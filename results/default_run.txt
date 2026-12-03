@@ -1,0 +1,14 @@
+Default simulation results
+==========================
+Wavelength: 632.8 nm
+Gaussian field radius w0: 1.000 mm
+Grid: 1024 x 1024; window: 10.0 mm; dx: 0.00976562 mm
+Elements: vortex ell=2, axicon alpha=1 deg, refractive index n=1.458
+Propagation distance: 100.0 mm
+Estimated sampling distance limit: 154.324 mm (OK)
+Input power proxy: 1.57079633e+00 (relative to unit amplitude)
+Output power proxy: 1.57079633e+00
+Relative power difference: 4.241e-16
+Peak intensity: input 0.999905; output 26.024054; ratio 26.027
+
+Power is the sampled integral sum(I) * dx^2 over the finite periodic simulation window.
